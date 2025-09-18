@@ -1,0 +1,8 @@
+line-length = 120
+target-version = "py313"
+
+# https://docs.astral.sh/ruff/rules/
+[lint]
+select = ["A", "B", "C", "E", "F", "I", "ANN", "PT", "PL"]
+ignore = ["A002", "B009", "PLC0415"]
+fixable = ["ALL"]
